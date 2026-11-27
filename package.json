@@ -1,0 +1,32 @@
+{
+  "name": "@k9o/extension-runtime",
+  "version": "1.6.0",
+  "description": "Runtime client for code running inside a Kilimanjaro extension.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "dependencies": {
+    "@k9o/extension-manifest": "1.6.0"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://kilimanjaro.dev",
+  "files": [
+    "src",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/k9o-platform/sdk-extension-runtime-typescript.git"
+  }
+}
